@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BauhausDecide" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bauhaus_cream</item>
+        <item name="android:statusBarColor">@color/bauhaus_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/bauhaus_cream</item>
+        <item name="colorPrimary">@color/bauhaus_black</item>
+        <item name="colorAccent">@color/bauhaus_red</item>
+        <item name="android:textColor">@color/bauhaus_black</item>
+    </style>
+</resources>

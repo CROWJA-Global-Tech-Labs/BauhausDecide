@@ -1,0 +1,1 @@
+# Bauhaus Decide proguard rules

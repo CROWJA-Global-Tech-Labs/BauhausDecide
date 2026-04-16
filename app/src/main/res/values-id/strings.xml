@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BauhausDecide</string>
+    <string name="title_top">BAUHAUS</string>
+    <string name="title_bottom">DECIDE</string>
+    <string name="btn_spin">SPIN</string>
+    <string name="btn_add_option">+ TAMBAH OPSI</string>
+    <string name="result_placeholder">— ? —</string>
+    <string name="default_yes">YA</string>
+    <string name="default_no">TIDAK</string>
+    <string name="default_maybe">MUNGKIN</string>
+    <string name="default_ask_later">TANYA NANTI</string>
+    <string name="hint_option_text">teks opsi</string>
+    <string name="toast_min_options">butuh minimal 2 opsi</string>
+    <string name="toast_max_options">maksimal 12 opsi</string>
+    <string name="cd_delete">hapus opsi</string>
+    <string name="cd_pointer">penunjuk</string>
+</resources>
